@@ -1,5 +1,4 @@
-# NUMPY PRACTICALS: ALL 40 QUESTIONS + 10 STUDENT DATASET EXERCISES
-# Install NumPy first: pip install numpy
+
 
 import numpy as np
 
